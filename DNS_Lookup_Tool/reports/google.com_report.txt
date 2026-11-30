@@ -1,0 +1,22 @@
+============================================================
+DNS LOOKUP REPORT
+============================================================
+
+Domain : google.com
+Scan Time : 2026-07-09 14:28:39.875400
+
+IP Address : 142.251.38.14
+Hostname : lcmcta-ac-in-f14.1e100.net
+Version : IPv4
+Socket Type : 1
+Protocol : 6
+------------------------------------------------------------
+IP Address : 2a00:1450:4018:80b::200e
+Hostname : lcmcta-am-in-x0e.1e100.net
+Version : IPv6
+Socket Type : 1
+Protocol : 6
+------------------------------------------------------------
+
+Total Addresses : 2
+Lookup Time : 0.032633 seconds
